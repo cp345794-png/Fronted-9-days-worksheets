@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+</head>
+<body>
+<div>
+    <input type="number" name="" id="inputid">
+<button onclick="check()">check</button>
+<h1 id="statusid">status is:</h1>
+</div>
+<script>
+    let inputelement=document.getELementByID("inputid")
+    let h1tag=document.getELementByID("statustid")
+    let number=parselnt(Math.random()*100)
+    cansole.log(number)
+function check(){
+    if
+    (inputelement.value==""){
+        alert("please any number");
+    }
+    else{
+        cansole.log(inputelement.value)
+     if(number==inputelement.value) 
+     {  
+            cansole.log("you are the winner")
+            h1tag.textContent=("status is: you are the winner")
+     }
+     else{
+        cansole.log("system is the winnner")
+        h1tag.textContent="status is:system is winner"
+     }
+        }
+    }
+
+
+</script>
+    
+</body>
+</html>

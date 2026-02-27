@@ -1,0 +1,45 @@
+.main-heading{
+    background-color: antiquewhite;
+    width:20%;
+     text-align:center ;
+     padding: 20px;
+     border: 2px solid black;
+     border-radius:20px;
+}
+.maim-heading:hover{
+  box-shadow: 10px 15px 15px;
+  /* x axis y axis blur colour;
+  */
+}
+  .mobile-style{
+  hight:200px;
+  width:200px;
+  border-radius: 20px;
+  }
+  .addcart{
+    background-color: azure;
+    border:none;
+    padding:8px;
+    margin-right:15px;
+    border-radius: 10px;
+  }
+  .buynow{
+    background-color: aqua;
+    color: #fff;
+    border: none;
+    padding: 8px;
+     margin-right:15px;
+    border-radius: 10px;
+
+  }
+  .buynow:hover{
+    background-attachment: transparent;
+    cursor:pointer;
+    border:2px solid-black;
+  }
+  .main-box{
+    display: flex;
+    flex-direction:row;
+    justify-conteny:start;
+    gap:20px;
+  }
